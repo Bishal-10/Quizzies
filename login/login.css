@@ -1,0 +1,186 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+    color: #111;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Navbar */
+.navbar {
+    width: 100%;
+    padding: 20px 40px;
+    display: flex;
+    align-items: center;
+    background: #ffffff;
+    /* Removed border for cleaner look, added subtle padding */
+}
+
+.navbar .logo {
+    font-size: 22px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #000;
+    text-decoration: none;
+    letter-spacing: -0.5px;
+}
+
+.navbar .logo span {
+    font-size: 24px;
+}
+
+.navbar .slogan {
+    margin-left: 24px;
+    font-size: 14px;
+    color: #888;
+    font-weight: 400;
+}
+
+/* Main Content */
+.main-content {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 380px;
+    /* Slightly narrower for modern feel */
+}
+
+.form-box {
+    background: #ffffff;
+    text-align: center;
+}
+
+.form-box h2 {
+    font-size: 28px;
+    color: #000;
+    margin-bottom: 8px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+.form-box .subtitle {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 32px;
+}
+
+.input-group {
+    margin-bottom: 16px;
+    text-align: left;
+}
+
+.input-group label {
+    display: block;
+    font-size: 13px;
+    font-weight: 500;
+    color: #333;
+    margin-bottom: 6px;
+}
+
+/* New Input Style: Gray Background, No Border */
+.input-group input {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid transparent;
+    background-color: #f3f4f6;
+    /* Light gray background */
+    border-radius: 8px;
+    font-size: 15px;
+    color: #000;
+    transition: all 0.2s ease;
+    outline: none;
+}
+
+.input-group input:focus {
+    background-color: #ffffff;
+    border-color: #000;
+    box-shadow: 0 0 0 4px rgba(0, 0, 0, 0.05);
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    background: #000;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.1s ease, opacity 0.2s ease;
+    margin-top: 24px;
+}
+
+button:hover {
+    opacity: 0.9;
+    transform: translateY(-1px);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+p {
+    margin-top: 24px;
+    font-size: 13px;
+    color: #666;
+}
+
+p a {
+    color: #000;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+p a:hover {
+    text-decoration: underline;
+}
+
+/* Error/Success Messages */
+#msg {
+    margin-bottom: 24px;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 13px;
+    text-align: left;
+    font-weight: 500;
+}
+
+#msg[style*="color:red"] {
+    background-color: #fff1f2;
+    color: #e11d48 !important;
+}
+
+#msg[style*="color:green"] {
+    background-color: #ecfdf5;
+    color: #059669 !important;
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        padding: 15px 20px;
+        justify-content: center;
+    }
+
+    .navbar .slogan {
+        display: none;
+        /* Hide slogan on mobile for cleaner look */
+    }
+}

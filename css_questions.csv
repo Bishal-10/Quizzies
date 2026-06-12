@@ -1,0 +1,226 @@
+Question,Option A,Option B,Option C,Option D,Correct Answer,Difficulty
+What does CSS stand for?,Cascading Style Sheets,Creative Style Sheets,Computer Style Sheets,Colorful Style Sheets,A,Easy
+Which HTML tag is used to define an internal style sheet?,<script>,<css>,<style>,<link>,C,Easy
+Which HTML attribute is used to define inline styles?,class,styles,font,style,D,Easy
+Which is the correct CSS syntax?,body:color=black;,body {color: black;},{body;color:black;},{body:color=black;},B,Easy
+How do you insert a comment in a CSS file?,// this is a comment,' this is a comment,/* this is a comment */,// this is a comment //,C,Easy
+Which property is used to change the background color?,color,bgcolor,background-color,bg-color,C,Easy
+How do you add a background color for all <h1> elements?,all.h1 {background-color:#FFFFFF;},h1.all {background-color:#FFFFFF;},h1 {background-color:#FFFFFF;},h1 {bg-color:#FFFFFF;},C,Easy
+Which property is used to change the text color of an element?,fgcolor,color,text-color,font-color,B,Easy
+Which CSS property controls the text size?,font-style,text-size,font-size,text-style,C,Easy
+What is the correct CSS to make all <p> elements bold?,p {text-size:bold;},p {font-weight:bold;},"<p style=""text-size:bold;"">",p {font-style:bold;},B,Easy
+How do you display hyperlinks without an underline?,a {text-decoration:none;},a {underline:none;},a {decoration:no-underline;},a {text-decoration:no-underline;},A,Easy
+How do you make each word in a text start with a capital letter?,text-transform:capitalize,text-style:capitalize,transform:capitalize,font-transform:capitalize,A,Easy
+Which property is used to change the font of an element?,font-family,font-style,font-weight,font-variant,A,Easy
+How do you make the text bold?,font:bold;,style:bold;,font-weight:bold;,text:bold;,C,Easy
+Which property is used to change the left margin of an element?,padding-left,margin-left,indent,text-indent,B,Easy
+When using the padding property; are you allowed to use negative values?,Yes,No,Only in CSS3,Depends on the browser,B,Easy
+How do you select an element with id 'demo'?,#demo,.demo,demo,*demo,A,Easy
+How do you select elements with class name 'test'?,#test,.test,test,*test,B,Easy
+How do you select all p elements inside a div element?,div.p,div p,div + p,div > p,B,Easy
+What is the default value of the position property?,relative,fixed,absolute,static,D,Easy
+Which property is used to align text to the center?,text-align,align-text,center-text,font-align,A,Easy
+Which input type defines a slider control?,slider,range,controls,search,B,Easy
+Which property specifies the stack order of an element?,z-index,s-index,stack-index,order-index,A,Easy
+Which property is used to set the spacing between lines of text?,line-spacing,line-height,spacing,text-spacing,B,Easy
+How do you specify a straight line gradient?,linear-gradient(),gradient-linear(),straight-gradient(),line-gradient(),A,Easy
+Which property allows you to set an image as a border?,border-image,border-picture,border-img,border-src,A,Easy
+How do you set the style of a list item marker?,list-style-type,list-style,list-type,marker-style,A,Easy
+Which property controls the capitalization of text?,text-transform,text-style,font-transform,font-style,A,Easy
+Which property adds a shadow to text?,text-shadow,font-shadow,shadow-text,text-effect,A,Easy
+Which property is used to create space between the element's border and inner content?,margin,padding,border,spacing,B,Easy
+Which property is used to create space outside the element's border?,margin,padding,border,spacing,A,Easy
+What is the value of the margin property for centering a block element horizontally?,margin: auto,margin: center,margin: 0 auto,margin: 50%,C,Easy
+Which CSS unit is relative to the font-size of the element?,px,em,cm,pt,B,Easy
+Which CSS unit is relative to the width of the viewport?,vh,vw,vmin,%,B,Easy
+Which property specifies the width of the border?,border-width,border-style,border-color,border-size,A,Easy
+Which property specifies the style of the border?,border-width,border-style,border-color,border-type,B,Easy
+Which property specifies the color of the border?,border-width,border-style,border-color,border-tint,C,Easy
+What is the correct way to link an external CSS file?,<link rel='stylesheet' type='text/css' href='mystyle.css'>,<style src='mystyle.css'>,<stylesheet>mystyle.css</stylesheet>,<link src='mystyle.css'>,A,Easy
+Which selector selects all elements of a specific type?,Type selector,Class selector,ID selector,Universal selector,A,Easy
+Which selector selects an element with a specific ID?,Type selector,Class selector,ID selector,Universal selector,C,Easy
+Which selector selects elements with a specific class?,Type selector,Class selector,ID selector,Universal selector,B,Easy
+Which selector selects all elements in the document?,Type selector,Class selector,ID selector,Universal selector,D,Easy
+Which property sets the opacity level for an element?,opacity,transparent,filter,visibility,A,Easy
+Which property specifies whether an element is visible?,visibility,display,opacity,hidden,A,Easy
+Which property specifies how an element should handle content that is too big to fit?,overflow,clip,resize,scroll,A,Easy
+Which property specifies the type of cursor to be displayed?,cursor,pointer,mouse,hand,A,Easy
+Which property defines the shape of the border corners?,border-radius,corner-radius,border-corner,radius-border,A,Easy
+Which property specifies the alignment of table content?,text-align,vertical-align,align-content,table-align,A,Easy
+Which property sets the background image of an element?,background-image,background-img,bg-image,img-background,A,Easy
+Which property sets the starting position of a background image?,background-position,background-origin,background-start,img-pos,A,Easy
+Which property sets if/how a background image will be repeated?,background-repeat,background-loop,repeat-background,img-repeat,A,Easy
+Which property sets whether a background image is fixed or scrolls with the rest of the page?,background-attachment,background-fix,background-scroll,img-attach,A,Easy
+Which property creates a small-caps font?,font-variant,font-style,text-transform,font-caps,A,Easy
+Which property sets the boldness of the font?,font-weight,font-bold,text-weight,font-style,A,Easy
+Which property sets the size of the font?,font-size,text-size,size-font,font-height,A,Easy
+Which property sets the style of the font?,font-style,text-style,style-font,font-variant,A,Easy
+Which property sets the family of the font?,font-family,text-family,family-font,font-type,A,Easy
+Which selector selects elements based on the state of the element?,Pseudo-class,Pseudo-element,Attribute selector,Class selector,A,Easy
+Which selector is used to insert content before or after an element?,Pseudo-element,Pseudo-class,Attribute selector,Class selector,A,Easy
+Which CSS property is used to specify the appearance of a link that has not been visited?,:link,:visited,:hover,:active,A,Easy
+Which CSS property is used to specify the appearance of a link that has been visited?,:link,:visited,:hover,:active,B,Easy
+Which CSS property is used to specify the appearance of a link when the mouse is over it?,:link,:visited,:hover,:active,C,Easy
+Which CSS property is used to specify the appearance of a link the moment it is clicked?,:link,:visited,:hover,:active,D,Easy
+Which property is used to overlap elements?,z-index,overlap,layer,stack,A,Easy
+Which property defines the bottom margin of an element?,margin-bottom,margin-down,bottom-margin,margin-b,A,Easy
+Which property defines the right padding of an element?,padding-right,padding-end,right-padding,padding-r,A,Easy
+Which property defines the left border width?,border-left-width,border-width-left,left-border-width,width-border-left,A,Easy
+Which unit represents a percentage of the containing element?,%,px,em,rem,A,Easy
+Which unit is an absolute length unit?,cm,em,rem,vw,A,Easy
+What does the 'p' stand for in a p tag?,Paragraph,Part,Page,Person,A,Easy
+What does the 'h1' stand for?,Heading 1,Head 1,Header 1,High 1,A,Easy
+What is the default width of a block-level element?,100%,auto,50%,0,B,Easy
+Which color is represented by #000000?,Black,White,Red,Blue,A,Easy
+Which color is represented by #FFFFFF?,White,Black,Red,Blue,A,Easy
+Which color is represented by #FF0000?,Red,Green,Blue,Black,A,Easy
+Which CSS property is used to specify the layout of items in a flex container?,flex-direction,flex-wrap,justify-content,align-items,A,Medium
+Which value of the display property turns an element into a flex container?,flex,block,inline-flex,grid,A,Medium
+Which property defines how flex items are laid out along the main axis?,justify-content,align-items,flex-direction,align-content,A,Medium
+Which property defines how flex items are laid out along the cross axis?,align-items,justify-content,flex-direction,align-content,A,Medium
+Which property allows flex items to wrap onto multiple lines?,flex-wrap,flex-flow,flex-direction,wrap-flex,A,Medium
+Which property is a shorthand for flex-direction and flex-wrap?,flex-flow,flex-shorthand,flow-flex,flex-style,A,Medium
+Which property creates a grid container?,display: grid,display: flex,display: block,display: table,A,Medium
+Which property defines the columns of a grid container?,grid-template-columns,grid-columns,template-columns,grid-cols,A,Medium
+Which property defines the rows of a grid container?,grid-template-rows,grid-rows,template-rows,grid-row-gap,A,Medium
+Which property defines the gap between grid rows and columns?,gap,grid-gap,spacing,grid-spacing,A,Medium
+Which specific property defines the gap between grid rows?,row-gap,grid-row-gap,gap-row,spacing-row,A,Medium
+Which specific property defines the gap between grid columns?,column-gap,grid-column-gap,gap-column,spacing-column,A,Medium
+Which value of the position property makes an element positioned relative to its normal position?,relative,absolute,fixed,static,A,Medium
+Which value of the position property makes an element positioned relative to its nearest positioned ancestor?,absolute,relative,fixed,static,A,Medium
+Which value of the position property makes an element positioned relative to the viewport?,fixed,absolute,relative,static,A,Medium
+Which value of the position property makes an element switch between relative and fixed depending on scroll position?,sticky,fixed,relative,absolute,A,Medium
+Which property specifies the transparency of an element?,opacity,visibility,filter,display,A,Medium
+Which function is used to rotate an element in 2D?,rotate(),turn(),spin(),circle(),A,Medium
+Which function is used to scale an element in 2D?,scale(),size(),resize(),zoom(),A,Medium
+Which function is used to move an element in 2D?,translate(),move(),position(),shift(),A,Medium
+Which function is used to skew an element in 2D?,skew(),tilt(),slant(),lean(),A,Medium
+Which property is used to apply a transition effect to an element?,transition,transform,animation,effect,A,Medium
+Which property specifies the duration of a transition effect?,transition-duration,transition-time,time-transition,duration-transition,A,Medium
+Which property specifies the timing function of a transition effect?,transition-timing-function,transition-speed,speed-curve,timing-function,A,Medium
+Which property specifies the delay of a transition effect?,transition-delay,delay-transition,time-delay,wait-transition,A,Medium
+Which rule is used to define keyframes for an animation?,@keyframes,@animation,@frames,@rule,A,Medium
+Which property binds an animation to an element?,animation-name,animation-bind,bind-animation,name-animation,A,Medium
+Which property specifies the duration of an animation?,animation-duration,animation-time,time-animation,duration-animation,A,Medium
+Which property specifies the timing function of an animation?,animation-timing-function,animation-speed,speed-curve,timing-function,A,Medium
+Which property specifies the delay of an animation?,animation-delay,delay-animation,time-delay,wait-animation,A,Medium
+Which property specifies the number of times an animation should play?,animation-iteration-count,animation-count,iteration-count,play-count,A,Medium
+Which property specifies the direction of an animation?,animation-direction,direction-animation,play-direction,animation-flow,A,Medium
+Which function calculates a value based on mathematical expression?,calc(),math(),calculate(),eval(),A,Medium
+Which selector selects every element that is the first child of its parent?,:first-child,:last-child,:nth-child(1),:only-child,A,Medium
+Which selector selects every element that is the last child of its parent?,:last-child,:first-child,:nth-child(last),:only-child,A,Medium
+Which selector selects every element that is the nth child of its parent?,:nth-child(),:child(),:nth(),:element(),A,Medium
+Which selector enters content before the content of an element?,::before,::after,::first-letter,::first-line,A,Medium
+Which selector enters content after the content of an element?,::after,::before,::last-letter,::last-line,A,Medium
+Which selector selects the first letter of an element?,::first-letter,::first-line,::initial-letter,::start-letter,A,Medium
+Which selector selects the first line of an element?,::first-line,::first-letter,::initial-line,::start-line,A,Medium
+Which selector attributes selects elements with a specific attribute?,[attribute],.attribute,#attribute,*attribute,A,Medium
+Which selector selects elements with an attribute equal to a specific value?,[attribute=value],[attribute~=value],[attribute|=value],[attribute^=value],A,Medium
+Which selector selects elements with an attribute containing a specific word?,[attribute~=value],[attribute=value],[attribute|=value],[attribute*=value],A,Medium
+Which selector selects elements with an attribute starting with a specific value?,[attribute^=value],[attribute=value],[attribute$=value],[attribute*=value],A,Medium
+Which selector selects elements with an attribute ending with a specific value?,[attribute$=value],[attribute=value],[attribute^=value],[attribute*=value],A,Medium
+Which selector selects elements with an attribute containing a specific substring?,[attribute*=value],[attribute=value],[attribute~=value],[attribute^=value],A,Medium
+Which is NOT a valid value for the overflow property?,truncate,visible,hidden,scroll,A,Medium
+What does the 'em' unit refer to?,Font size of the parent,Font size of the root,Viewport width,Viewport height,A,Medium
+What does the 'rem' unit refer to?,Font size of the root element,Font size of the parent,Viewport width,Viewport height,A,Medium
+Which keyword is used to make a property inherit its value from its parent?,inherit,initial,unset,revert,A,Medium
+Which keyword is used to set a property to its default value?,initial,inherit,unset,revert,A,Medium
+"Which box model property includes content, padding, and border in the element's total width and height?",box-sizing: border-box,box-sizing: content-box,box-sizing: padding-box,box-sizing: margin-box,A,Medium
+Which media query feature checks the width of the viewport?,width,height,orientation,aspect-ratio,A,Medium
+Which media query feature checks the height of the viewport?,height,width,orientation,aspect-ratio,A,Medium
+Which media query feature checks the orientation of the viewport?,orientation,width,height,aspect-ratio,A,Medium
+What is the correct syntax for a media query?,@media screen and (max-width: 600px),@media (max-width: 600px),@media screen (max-width: 600px),@media query (max-width: 600px),A,Medium
+Which property hides an element but keeps its space in the layout?,visibility: hidden,display: none,opacity: 0,width: 0,A,Medium
+Which property removes an element from the layout completely?,display: none,visibility: hidden,opacity: 0,width: 0,A,Medium
+How do you select the third child element of a container?,:nth-child(3),:child(3),:nth(3),:item(3),A,Medium
+Which property controls how the background image behaves when scrolling?,background-attachment,background-scroll,background-fix,attachment-background,A,Medium
+Which property controls the order of flex items?,order,flex-order,item-order,z-index,A,Medium
+Which flexbox property controls how much a flex item will grow relative to others?,flex-grow,flex-shrink,flex-basis,flex-expand,A,Medium
+Which flexbox property controls how much a flex item will shrink relative to others?,flex-shrink,flex-grow,flex-basis,flex-contract,A,Medium
+Which flexbox property sets the initial main-axis size of a flex item?,flex-basis,flex-grow,flex-shrink,flex-start,A,Medium
+Which property specifies how grid auto-placed items are inserted?,grid-auto-flow,grid-flow,auto-flow,grid-insert,A,Medium
+Which CSS function creates an image consisting of a progressive transition between two or more colors along a straight line?,linear-gradient(),radial-gradient(),conic-gradient(),color-gradient(),A,Medium
+Which CSS function creates an image consisting of a progressive transition between two or more colors that radiate from an origin?,radial-gradient(),linear-gradient(),conic-gradient(),color-gradient(),A,Medium
+Which CSS property allows you to define the shape of an element?,clip-path,shape-outside,shape-inside,mask,A,Medium
+Which property specifies the number of columns an element should span in a grid?,grid-column-span,grid-column-end,grid-column-start,span-column,A,Medium
+Which property applies a filter effect like blur or brightness?,filter,effect,transform,blend,A,Medium
+Which CSS property defines how the content of a replaced element (like <img>) should be resized to fit its container?,object-fit,fit-content,image-fit,content-fit,A,Medium
+Which value of object-fit completely covers the container while maintaining aspect ratio?,cover,contain,fill,none,A,Medium
+Which value of object-fit scales the image to fit within the container while maintaining aspect ratio?,contain,cover,fill,none,A,Medium
+Which property is used to create a multi-column layout like a newspaper?,column-count,columns,multi-column,grid-columns,A,Medium
+Which property is used to crop an image?,object-fit,crop,clip,resize,A,Medium
+What is the CSS Specificity hierarchy from highest to lowest?,Inline styles > IDs > Classes > Elements,IDs > Classes > Elements > Inline styles,Inline styles > Elements > Classes > IDs,Classes > IDs > Inline styles > Elements,A,Hard
+Which CSS property is used to prevent an element from becoming a flex item?,float,position,display,clear,A,Hard
+What happens to the float property when applied to a flex item?,It is ignored,It floats the item within the container,It forces the container to block display,It converts the item to inline-block,A,Hard
+Which property controls the stacking context of an element without position: absolute/relative?,opacity (value < 1),margin,padding,border,A,Hard
+How do you select text that the user breaks onto a new line in a printed document?,Both widow and orphan control,widows,orphans,page-break-inside,A,Hard
+Which CSS property controls the state of text selection by the user?,user-select,text-select,select-text,selection,A,Hard
+What does the 'will-change' property do?,Hints browsers to optimize for upcoming changes,Forces a change immediately,Delays a change,Prevents a change,A,Hard
+Which property allows you to use a custom font file?,@font-face,@import,@font-family,@custom-font,A,Hard
+"In Flexbox, what is the default value of 'flex-shrink'?",1,0,auto,none,A,Hard
+"In Flexbox, what is the default value of 'flex-grow'?",0,1,auto,none,A,Hard
+Which CSS value for 'display' creates a block-level container for inline-level content?,inline-block,block,inline,flex,A,Hard
+Which combinator selector is represented by the > symbol?,Child combinator,Descendant combinator,Adjacent sibling combinator,General sibling combinator,A,Hard
+Which combinator selector is represented by the + symbol?,Adjacent sibling combinator,Child combinator,Descendant combinator,General sibling combinator,A,Hard
+Which combinator selector is represented by the ~ symbol?,General sibling combinator,Adjacent sibling combinator,Child combinator,Descendant combinator,A,Hard
+What is the result of 'margin: 10px 20px 30px'?,"Top: 10px, Right: 20px, Bottom: 30px, Left: 20px","Top: 10px, Right: 20px, Bottom: 30px, Left: 0","Top: 10px, Left/Right: 20px, Bottom: 30px",Invalid syntax,A,Hard
+What does the CSS variable syntax look like?,--variable-name,$variable-name,@variable-name,var-name,A,Hard
+How do you access a CSS variable?,var(--variable-name),call(--variable-name),$(--variable-name),using(--variable-name),A,Hard
+Which CSS function allows performing calculations using different units?,calc(),compute(),math(),eval(),A,Hard
+What is the default value of the 'position' property?,static,relative,absolute,fixed,A,Hard
+Which pseudo-element is used to style the first letter of a block-level element?,::first-letter,:first-letter,::initial-letter,:first-char,A,Hard
+Which property controls how content renders on a device with a different aspect ratio?,aspect-ratio,ratio,device-ratio,screen-ratio,A,Hard
+Which value of 'white-space' prevents text from wrapping?,nowrap,no-wrap,pre-wrap,pre-line,A,Hard
+Which property is used to smooth the font rendering on macOS/iOS?,-webkit-font-smoothing,font-smooth,text-rendering,font-antialiasing,A,Hard
+Which property controls the scrolling behavior of the browser window?,scroll-behavior,overflow-behavior,scroll-mode,window-scroll,A,Hard
+Which property can force a background graphic to be printed?,-webkit-print-color-adjust,print-color-adjust,color-adjust,force-print-background,B,Hard
+What does 'box-sizing: border-box' mean?,Width and height include padding and border,Width and height include margin,Width and height exclude padding and border,Width and height exclude margin,A,Hard
+Which CSS unit corresponds to 1% of the viewport's smaller dimension?,vmin,vmax,rem,em,A,Hard
+Which CSS unit corresponds to 1% of the viewport's larger dimension?,vmax,vmin,rem,em,A,Hard
+Which CSS property enables hardware acceleration for an element?,transform: translateZ(0),accelerate: true,hardware: enable,gpu: on,A,Hard
+Which property is used to create a reflection of an element?,-webkit-box-reflect,box-reflection,reflection,mirror,A,Hard
+Which property defines how the mask is composited with the element?,mask-composite,mask-mode,mask-type,mask-blend,A,Hard
+Which hidden state retains layout space and usually prevents click events?,visibility: hidden,opacity: 0,display: none,background: transparent,A,Hard
+Which hidden state retains layout space but allows click events?,opacity: 0,visibility: hidden,display: none,clip-path: circle(0),A,Hard
+Which property specifies the painting area of the background?,background-clip,background-origin,background-area,background-box,A,Hard
+Which property specifies the positioning area of the background images?,background-origin,background-clip,background-position,background-box,A,Hard
+Which property defines whether an element should treat newlines as breaks?,white-space,text-wrap,word-break,line-break,A,Hard
+Which property specifies how words should break when reaching the end of a line?,word-break,word-wrap,white-space,line-break,A,Hard
+Which CSS Grid unit represents a fraction of the available space?,fr,gr,%,px,A,Hard
+Which function allows you to clamp a value between an upper and lower bound?,clamp(),minmax(),limit(),range(),A,Hard
+Which function returns the smallest of a list of values?,min(),small(),least(),minimum(),A,Hard
+Which function returns the largest of a list of values?,max(),big(),most(),maximum(),A,Hard
+Which property sets the blending mode for background layers?,background-blend-mode,mix-blend-mode,blend-mode,layer-blend,A,Hard
+Which property sets the blending mode for an element's content with its parent?,mix-blend-mode,background-blend-mode,content-blend-mode,element-blend,A,Hard
+Which property allows text to be justified like a newspaper?,text-justify,text-align: justify,justify-content,align-text,B,Hard
+Which property specifies the tab size for an element?,tab-size,tab-width,indent-size,tab-space,A,Hard
+Which property defines the shape of the 'outside' of an element for text wrapping?,shape-outside,clip-path,mask,wrap-shape,A,Hard
+Which pseudo-class matches elements that have no children?,:empty,:blank,:null,:void,A,Hard
+Which pseudo-class matches an element that is the target of the current URL?,:target,:active,:focus,:current,A,Hard
+Which pseudo-class matches an element only if it is the only child of its type?,:only-of-type,:only-child,:unique,:single,A,Hard
+Which pseudo-class matches elements relative to the document root?,:root,:html,:body,:document,A,Hard
+Which selector allows you to select elements that do NOT match a criteria?,:not(),:non(),:n(),:inverse(),A,Hard
+What is the purpose of the 'content' property?,Used with ::before and ::after to insert content,Used to set the text content of a div,Used to link to external content,Used to set the alt text,A,Hard
+Which property controls whether an element is resizable by the user?,resize,user-resize,drag-resize,scale,A,Hard
+What is the default value of the 'resize' property?,none,both,horizontal,vertical,A,Hard
+Which property specifies the decoration added to an element?,text-decoration,decoration,font-decoration,style-decoration,A,Hard
+Which property specifies the line style for text decoration?,text-decoration-style,text-decoration-line,text-decoration-color,text-style,A,Hard
+Which property is used to prevent the browser from hiding scrollbars?,scrollbar-gutter,scrollbar-width,overflow-scroll,show-scrollbar,A,Hard
+Which property controls the width of the scrollbar in Firefox?,scrollbar-width,scrollbar-size,bar-width,scroll-width,A,Hard
+Which property specifies the color of the scrollbar thumb and track?,scrollbar-color,scrollbar-style,scroll-color,bar-color,A,Hard
+Which directive allows you to import another CSS file?,@import,@include,@require,@link,A,Hard
+Which directive allows you to support feature queries?,@supports,@media,@feature,@check,A,Hard
+Which property creates or resets a counter?,counter-reset,counter-create,counter-set,counter-new,A,Hard
+Which property increments a counter value?,counter-increment,counter-add,counter-plus,counter-up,A,Hard
+Which function retrieves the value of a counter?,counter(),get-counter(),count(),value(),A,Hard
+"Which property specifies the writing mode (e.g., vertical text)?",writing-mode,text-orientation,direction,vertical-align,A,Hard
+Which property specifies the orientation of text in mixed writing modes?,text-orientation,writing-mode,text-rotation,glyph-orientation,A,Hard
+Which property specifies how flexible items are aligned along the main axis of the current line?,justify-content,align-items,align-content,place-content,A,Hard
+Which property aligns the lines of a flexible container when there is extra space in the cross-axis?,align-content,align-items,justify-content,justify-items,A,Hard
+"Which CSS feature allows you to define colors using cylindrical coordinates (hue, whiteness, blackness)?",hwb(),hsl(),lab(),lch(),A,Hard
+Which property provides a hint to the browser about what aspects of an element will change?,will-change,transform,transition,future-change,A,Hard
+"Which CSS Grid property is a shorthand for grid-template-rows, grid-template-columns, grid-template-areas, grid-auto-rows, grid-auto-columns, and grid-auto-flow?",grid,grid-template,grid-shorthand,grid-all,A,Hard
+Which property defines how to handle text that overflows the containing box?,text-overflow,overflow-text,word-overflow,text-clip,A,Hard
+Which property specifies the duration of an animation update?,Not a standard property,animation-duration,transition-duration,update-duration,A,Hard
+Which CSS property controls the hyphenation of text?,hyphens,text-hyphen,word-break,hyphenate,A,Hard
+Which property defines how a flex item shrinks if necessary?,flex-shrink,flex-grow,flex-basis,flex-reduce,A,Hard

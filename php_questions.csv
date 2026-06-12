@@ -1,0 +1,226 @@
+Question,Option A,Option B,Option C,Option D,Correct Answer,Difficulty
+What does PHP stand for?,Personal Home Page,Private Home Page,PHP: Hypertext Preprocessor,Public Hypertext Preprocessor,C,Easy
+"PHP server scripts are surrounded by delimiters, which?",<?php...?>,<script>...</script>,&lt;?php...?&gt;,<?php>...&lt;?&gt;,A,Easy
+"How do you write ""Hello World"" in PHP?","echo ""Hello World"";","""Hello World"";","Document.Write(""Hello World"");","printf(""Hello World"");",A,Easy
+All variables in PHP start with which symbol?,!,$,&,@,B,Easy
+What is the correct way to end a PHP statement?,.,;,New line,None of these,B,Easy
+The PHP syntax is most similar to:,VBScript,JavaScript,Perl and C,Python,C,Easy
+"How do you get information from a form that is submitted using the ""get"" method?",$_GET[];,Request.QueryString;,Request.Form;,$_POST[];,A,Easy
+"When using the POST method, variables are displayed in the URL:",True,False,Depends on config,Only in Firefox,B,Easy
+Which of the following is NOT a valid variable name?,$my_var,$myVar,$my-var,$_myVar,C,Easy
+Which operator is used to check if two values are equal and of the same data type?,==,===,=,!=,B,Easy
+What is the correct way to create a function in PHP?,function myFunction(),create myFunction(),new_function myFunction(),def myFunction(),A,Easy
+"In PHP, which loop is used to loop through a block of code a specified number of times?",while,do...while,for,foreach,C,Easy
+Which statement is used to select one of many blocks of code to be executed?,if,switch,select,choose,B,Easy
+How do you create an array in PHP?,"$cars = array(""Volvo"", ""BMW"", ""Toyota"");","$cars = ""Volvo"", ""BMW"", ""Toyota"";","$cars = array[""Volvo"", ""BMW"", ""Toyota""];","$cars = [""Volvo"", ""BMW"", ""Toyota""];",A,Easy
+Which function returns the number of elements in an array?,count(),size(),length(),sizeof(),A,Easy
+"Which superglobal variable holds information about headers, paths, and script locations?",$_SERVER,$_GLOBALS,$_GET,$_SESSION,A,Easy
+How do you start a session in PHP?,session_start();,begin_session();,start_session();,session_begin();,A,Easy
+Which function is used to include a file?,include(),insert(),require_file(),import(),A,Easy
+Which function checks if a variable is set and is not NULL?,isset(),check(),validate(),is_null(),A,Easy
+Which function deletes a file?,unlink(),delete(),remove(),clear(),A,Easy
+Which function outputs formatted text?,printf(),echo(),print(),write(),A,Easy
+How do you define a constant in PHP?,"define(""GREETING"", ""Welcome"");","const GREETING = ""Welcome"";","constant(""GREETING"", ""Welcome"");","var GREETING = ""Welcome"";",A,Easy
+Which operator is used to concatenate two strings?,.,+,&,||,A,Easy
+Which is the correct way to add 1 to the $count variable?,$count++;,++count,$count =+1,count++;,A,Easy
+"What is the output of: echo strlen(""Hello world!"");",12,11,10,13,A,Easy
+Which function reverses a string?,strrev(),revstr(),reverse(),str_reverse(),A,Easy
+Which function replaces text within a string?,str_replace(),replace(),str_change(),change(),A,Easy
+Which operator is used for exponentiation?,**,^,exp,pow,A,Easy
+Which logical operator represents 'And'?,&&,||,!,#,A,Easy
+Which function generates a random integer?,rand(),random(),rnd(),int_rand(),A,Easy
+Which function converts a string to lowercase?,strtolower(),lower(),toLower(),str_lower(),A,Easy
+Which function converts a string to uppercase?,strtoupper(),upper(),toUpper(),str_upper(),A,Easy
+Which function removes whitespace from the beginning and end of a string?,trim(),strip(),clean(),cut(),A,Easy
+Which function returns the length of a string?,strlen(),length(),size(),count(),A,Easy
+"Which loop loops through a block of code once, and then repeats the loop as long as the specified condition is true?",do...while,while,for,foreach,A,Easy
+Which keyword is used to access a global variable from within a function?,global,extern,super,this,A,Easy
+How do you write a single-line comment in PHP?,// Comment,# Comment,<!-- Comment -->,Both A and B,D,Easy
+Which function sorts an array in ascending order?,sort(),rsort(),asort(),ksort(),A,Easy
+Which function finds the position of the first occurrence of a substring in a string?,strpos(),position(),find(),search(),A,Easy
+What does `var_dump()` do?,Outputs the type and value of variables,Outputs the variable value only,Deletes the variable,Changes variable type,A,Easy
+Which PHP superglobal contains file upload data?,$_FILES,$_POST,$_GET,$_UPLOAD,A,Easy
+Which PHP superglobal contains cookie data?,$_COOKIE,$_SESSION,$_SERVER,$_GET,A,Easy
+Which PHP superglobal contains session variables?,$_SESSION,$_COOKIE,$_SERVER,$_GLOBAL,A,Easy
+Which function sets a cookie?,setcookie(),makecookie(),cookie(),create_cookie(),A,Easy
+Which function gets the current date/time?,date(),time(),now(),current(),A,Easy
+"To include a file and stop script execution on failure, use:",require(),include(),load(),import(),A,Easy
+Which data type is not valid in PHP?,Char,String,Integer,Boolean,A,Easy
+Is PHP case-sensitive for variable names?,Yes,No,Depends on OS,Only for arrays,A,Easy
+Is PHP case-sensitive for function names?,No,Yes,Depends on OS,Only method names,A,Easy
+Which character is used to escape special characters in a string?,\ (Backslash),/ (Slash),@,#,A,Easy
+What value does a Boolean representing false have as an integer?,0,1,-1,NULL,A,Easy
+Which function creates a unique ID?,uniqid(),id(),uid(),unique(),A,Easy
+Which function puts script execution to sleep for a number of seconds?,sleep(),wait(),delay(),pause(),A,Easy
+Which function terminates the execution of the script?,exit(),stop(),break,halt(),A,Easy
+Which keyword is used to define a class?,class,def,Object,Structure,A,Easy
+What is the default method for form submission?,GET,POST,REQUEST,PUT,A,Easy
+Which function checks if a file exists?,file_exists(),exists(),is_file(),has_file(),A,Easy
+"Inside a class, how do you refer to the current object?",$this,self,object,current,A,Easy
+Which access modifier makes a property accessible only within the class?,private,public,protected,static,A,Easy
+Which access modifier makes a property accessible from everywhere?,public,private,protected,static,A,Easy
+Which function creates a directory?,mkdir(),dir(),create_dir(),folder(),A,Easy
+Which operator is used to access properties of an object?,->,.,::,=>,A,Easy
+Which sign is used for the modulo operator?,%,/,#,mod,A,Easy
+Which function converts a string to an array?,explode(),split(),array_from_string(),str_split(),A,Easy
+Which function converts an array to a string?,implode(),join(),array_to_string(),combine(),A,Easy
+What is the index of the first element in an indexed array?,0,1,-1,Depends,A,Easy
+Which PHP constant contains the current file's directory?,__DIR__,__FILE__,__PATH__,__FOLDER__,A,Easy
+Which PHP constant contains the current file's full path?,__FILE__,__DIR__,__PATH__,__NAME__,A,Easy
+Which function removes HTML and PHP tags from a string?,strip_tags(),clean_tags(),remove_tags(),delete_tags(),A,Easy
+Which function rounds a floating-point number?,round(),ceil(),floor(),int(),A,Easy
+Which function returns the type of a variable?,gettype(),type(),typeof(),is_type(),A,Easy
+Which function includes a file only once?,include_once(),require_once(),include_1(),load_once(),A,Easy
+Which loop is specifically designed working with arrays?,foreach,for,while,do...while,A,Easy
+Which symbol is used for key-value assignment in arrays?,=>,->,=,:,A,Easy
+Which function encrypts a password using a one-way hashing algorithm (old)?,md5(),encrypt(),hash(),sha1(),A,Easy
+What is the purpose of the `header()` function?,To send a raw HTTP header,To include a header file,To get the head of the HTML,To redirect instantly without HTTP,A,Medium
+Which function validates an email address format?,filter_var() with FILTER_VALIDATE_EMAIL,preg_match(),check_email(),is_email(),A,Medium
+How can you prevent SQL injection?,Prepared Statements,Escaping Strings,Using PDO,All of the above,D,Medium
+Which function is used to read a file into a string?,file_get_contents(),fopen(),readfile(),file(),A,Medium
+Which function is used to write a string to a file?,file_put_contents(),fwrite(),write_file(),fputs(),A,Medium
+What is the correct way to connect to a MySQL database using MySQLi?,"$conn = new mysqli($server, $user, $pass, $db);","$conn = mysqli_connect($server, $user, $pass);","$conn = connect($server, $user, $pass, $db);","mysql_connect($server, $user, $pass);",A,Medium
+Which function causes the script to sleep for a specified number of microseconds?,usleep(),sleep(),wait(),delay(),A,Medium
+What is the difference between `echo` and `print`?,"echo has no return value, print returns 1","print has no return value, echo returns 1",They are identical,"echo can print arrays, print cannot",A,Medium
+How do you check if a session variable 'user' exists?,if(isset($_SESSION['user'])),if(exists($_SESSION['user'])),if($_SESSION['user']),if(session_exists('user')),A,Medium
+Which function allows you to upload a file?,move_uploaded_file(),upload_file(),copy(),file_put_contents(),A,Medium
+What indicates the end of a PHP session?,Closing the browser,session_destroy(),Timeout,All of the above,D,Medium
+Which function parses a JSON string into a PHP variable?,json_decode(),json_encode(),json_parse(),to_json(),A,Medium
+Which function converts a PHP variable into a JSON string?,json_encode(),json_decode(),json_stringify(),to_string(),A,Medium
+Which keyword is used to handle exceptions?,try...catch,if...else,switch,error...handle,A,Medium
+Which keyword calls the parent class constructor?,parent::__construct(),super::__construct(),base::__construct(),this::__construct(),A,Medium
+What does the `static` keyword mean for a class property?,"It belongs to the class, not instances",It cannot be changed,It is only visible to the class,It is dynamic,A,Medium
+Which interface must a class implement to be compatible with `foreach`?,Iterator,Traversable,ArrayAccess,Loopable,B,Medium
+What is a Trait in PHP?,A mechanism for code reuse in single inheritance languages,A type of Interface,A Class that cannot be instantiated,A global variable,A,Medium
+Which function sets the default timezone?,date_default_timezone_set(),set_timezone(),date_timezone(),time_set(),A,Medium
+Which PHP array function combines keys and values into an array?,array_combine(),array_merge(),array_add(),array_map(),A,Medium
+Which PHP array function checks if a value exists in an array?,in_array(),array_search(),exists(),array_key_exists(),A,Medium
+Which PHP array function checks if a key exists in an array?,array_key_exists(),in_array(),key_exists(),isset(),A,Medium
+What does `implode()` do?,Joins array elements with a string,Splits a string into an array,Sorts an array,Filters an array,A,Medium
+What does `explode()` do?,Splits a string by a string into an array,Joins array elements,Finds length of string,Randomizes string,A,Medium
+Which SPL class creates an array object?,ArrayObject,SPLArray,ArrayIterator,ObjectArray,A,Medium
+Which function is used to free the memory associated with a result?,mysqli_free_result(),free(),delete(),clear_result(),A,Medium
+How do you delete a cookie?,Set expiration date to the past,delete_cookie(),unset($_COOKIE['name']),Only closing browser,A,Medium
+Which function converts valid HTML characters to HTML entities?,htmlspecialchars(),htmlentities(),html_escape(),escape(),A,Medium
+Which function strips whitespace (or other characters) from the end of a string?,rtrim(),ltrim(),trim(),strip(),A,Medium
+Which magic method is triggered when invoking inaccessible methods in an object?,__call(),__get(),__set(),__invoke(),A,Medium
+Which magic method is triggered when accessing inaccessible properties?,__get(),__set(),__call(),__isset(),A,Medium
+What follows the `try` block in exception handling?,catch,except,error,final,A,Medium
+Which function changes the file permissions?,chmod(),chown(),chgrp(),perm(),A,Medium
+Which function changes the file owner?,chown(),chmod(),owner(),set_owner(),A,Medium
+What is the correct scope of a variable declared inside a function?,Local,Global,Static,Public,A,Medium
+How do you declare a static function?,static function myFunc(),function static myFunc(),public static myFunc(),static myFunc(),A,Medium
+Which operator is used to check if an object is an instance of a class?,instanceof,typeof,is_a,check_class,A,Medium
+What does the `list()` construct do?,Assigns variables as if they were an array,Creates a list,Prints a list,Sorts a list,A,Medium
+Which function sends an email?,mail(),send_mail(),email(),smtp_send(),A,Medium
+What is Cross-Site Scripting (XSS)?,Injecting malicious scripts into web pages,Stealing database passwords,Overloading the server,Hacking the email,A,Medium
+What is CSRF?,Cross-Site Request Forgery,Cross-Server Request Forgery,Client-Side Request Forgery,Common Server Request Format,A,Medium
+Which method is used to hash passwords securely in modern PHP?,password_hash(),md5(),sha1(),crypt(),A,Medium
+Which function verifies a password created with `password_hash()`?,password_verify(),check_password(),verify_hash(),validate_password(),A,Medium
+What is the default port for HTTP?,80,21,443,8080,A,Medium
+Which superglobal is used to collect data sent via HTTP headers?,$_SERVER,$_HEADER,$_REQUEST,$_ENV,A,Medium
+Which function returns the part of a string after a specified character?,strstr(),substr(),strchr(),strpos(),A,Medium
+"Which function is used to sort an associative array in ascending order, according to the value?",asort(),ksort(),arsort(),krsort(),A,Medium
+"Which function is used to sort an associative array in ascending order, according to the key?",ksort(),asort(),krsort(),arsort(),A,Medium
+Which function returns the last element of an array?,end(),last(),final(),pop(),A,Medium
+Which function is used to create an array containing a range of elements?,range(),array_fill(),list(),create_range(),A,Medium
+What does the `final` keyword prevent?,Method overriding and class inheritance,Only class inheritance,Only method overriding,Object instantiation,A,Medium
+Which method is called automatically when an object is instantiated?,__construct(),__init(),__create(),__start(),A,Medium
+Which method is called when a script ends or object is destroyed?,__destruct(),__end(),__delete(),__close(),A,Medium
+Which function gets the name of the class of an object?,get_class(),class_name(),get_object_name(),typeof(),A,Medium
+Which statement allows you to define a block of code to be executed when an exception is improperly handled/not caught?,set_exception_handler(),catch_all(),error_log(),try_catch(),A,Medium
+What does `die()` do?,Equivalvent to exit(),Deletes a file,Kills the server process,Stops the database,A,Medium
+Which function checks if a directory exists?,is_dir(),dir_exists(),check_dir(),folder_exists(),A,Medium
+Which function reads a directory into an array?,scandir(),readdir(),list_dir(),get_dir(),A,Medium
+Which function counts the number of words in a string?,str_word_count(),word_count(),count_words(),strlen(),A,Medium
+Which function repeats a string a specified number of times?,str_repeat(),repeat(),loop_string(),duplicate(),A,Medium
+Which function capitalizes the first character of each word in a string?,ucwords(),ucfirst(),capitalize(),title(),A,Medium
+Which boolean matches the concept of 'Identical' operator?,True,False,Equal,Same,A,Medium
+"What is the difference between single quotes '' and double quotes """" in strings?","Double quotes parse variables, single do not",Single quotes parse variables,No difference,Single quotes are faster,A,Medium
+Which function determines if a variable is a number or a numeric string?,is_numeric(),is_int(),is_number(),check_num(),A,Medium
+Which function checks if a variable is an array?,is_array(),gettype(),check_array(),has_array(),A,Medium
+Which function escapes a string for use in a mysql_query (Deprecated but concept exists)?,mysql_real_escape_string(),escape_string(),addslashes(),clean_string(),A,Medium
+What is the use of `addslashes()`?,Quote string with slashes,Remove slashes,Add comment slashes,Divide string,A,Medium
+Which operator is the execution operator (backticks)?,`,~,^,@,A,Medium
+What is `$_REQUEST`?,"Associative array containing $_GET, $_POST and $_COOKIE",Only $_POST,Only $_GET,Server request headers,A,Medium
+Which function sets a timeout for the script?,set_time_limit(),timeout(),limit_time(),max_execution_time(),A,Medium
+Which function unsets a variable?,unset(),delete(),clear(),remove(),A,Medium
+Which loop is best for iterating through an associative array?,foreach,for,while,do-while,A,Medium
+Which statement jumps to a label?,goto,jump,next,break,A,Medium
+What does `break 2;` do?,Breaks out of 2 nested loops,Breaks twice,Errors out,Stops script,A,Medium
+Which function returns current Unix timestamp with microseconds?,microtime(),time(),now(),date(),A,Medium
+What is Late Static Binding in PHP?,Referencing the called class in a static inheritance context using static::,Binding variables late in execution,Linking libraries at runtime,Deferring class loading,A,Hard
+Which keyword is used for Late Static Binding?,static,self,parent,this,A,Hard
+What is a Closure in PHP?,Anonymous function that can capture variables from the parent scope,A function that closes the script,A private method,A final class,A,Hard
+Which keyword allows an anonymous function to inherit variables from the parent scope?,use,global,inherit,scope,A,Hard
+What is a Generator in PHP?,A function that yields values one by one using `yield`,A tool to create code,A random number generator,A database seeder,A,Hard
+What does `yield` do in a function?,Pauses execution and returns a value to the generator,Stops the function,Returns a final value,Throws an exception,A,Hard
+What is the difference between `self::` and `static::`?,"self refers to the defining class, static refers to the called class","static refers to defining, self to called",No difference,"self is for methods, static for properties",A,Hard
+What does the `__invoke()` magic method do?,Allows an object to be called as a function,Calls a method automatically,Invokes a static method,Starts the script,A,Hard
+Which function handles the autoloading of classes?,spl_autoload_register(),__autoload(),class_loader(),load_class(),A,Hard
+What is Reflection in PHP?,"The ability to inspect classes, interfaces, functions, and methods at runtime",Mirroring output to a file,Comparing two objects,Evaluating math expressions,A,Hard
+Which interface allows an object to be used like an array?,ArrayAccess,ArrayObject,Traversable,Countable,A,Hard
+Which interface allows you to serialize an object via `serialize()`?,Serializable,JsonSerializable,Stringable,Exportable,A,Hard
+What is a Namespace?,A way of encapsulating items to solve name collisions,A folder structure,A memory space,A database connection,A,Hard
+Which keyword is used to declare a namespace?,namespace,package,module,declare,A,Hard
+How do you alias a namespace or class?,use Path\To\Class as Alias,alias Path\To\Class,import Class as Alias,include Class as Alias,A,Hard
+Which PSR standard defines the Coding Style Guide?,PSR-1 / PSR-12,PSR-4,PSR-0,PSR-7,A,Hard
+Which PSR standard defines the Autoloader?,PSR-4,PSR-1,PSR-3,PSR-7,A,Hard
+Which function executes an external program?,exec(),run(),start(),call(),A,Hard
+What is output buffering (`ob_start`) used for?,Capturing output before sending it to the browser,Buffering database queries,Optimizing images,Caching variables,A,Hard
+Which function flushes the output buffer?,ob_flush(),flush_buffer(),send_buffer(),output_send(),A,Hard
+What is a PDO?,PHP Data Objects - a database access layer,PHP Data Output,Personal Database Object,Public Data Option,A,Hard
+What is the advantage of PDO over MySQLi?,Supports multiple database drivers,Faster performance,Easier syntax,Built-in ORM,A,Hard
+What is dependency injection?,Passing dependencies into a class rather than creating them inside,Injecting code into script,Installing dependencies via Composer,Database injection,A,Hard
+What is Composer?,A dependency manager for PHP,A music editor,A text editor,A compiler,A,Hard
+Which file defines Composer dependencies?,composer.json,composer.lock,package.json,config.xml,A,Hard
+What is the `declare(strict_types=1);` directive?,Enforces strict type checking for function calls and returns,Enables strict error reporting,Disables deprecated functions,Optimizes code,A,Hard
+What is the Null Coalescing Operator?,??,?:,||,&&,A,Hard
+What does `$a ?? $b` return?,"Value of $a if set and not null, else $b","Value of $a if true, else $b",Both values,Null,A,Hard
+What is the Spaceship Operator?,<=>,<==>,!==,===,A,Hard
+What does the Spaceship Operator return?,"-1, 0, or 1 based on comparison",True or False,The larger value,The smaller value,A,Hard
+Which trait method conflict resolution keyword is used?,insteadof,replace,override,use,A,Hard
+What is a `WeakReference`?,A reference to an object that doesn't prevent it from being destroyed,A broken link,A variable with no value,A deprecated function,A,Hard
+Which function performs a regular expression match?,preg_match(),ereg(),regex(),match(),A,Hard
+Which modifier in Regex makes it case-insensitive?,i,g,m,s,A,Hard
+What does `parse_url()` do?,Parses a URL and returns its components,Validates a URL,Redirects to a URL,Encodes a URL,A,Hard
+Which function generates a hash using HMAC?,hash_hmac(),hmac(),sha256(),md5(),A,Hard
+What distinguishes `require` from `include`?,"require throws a fatal error on failure, include only a warning",include throws fatal error,require is faster,include is faster,A,Hard
+Which extension provides cURL support?,php-curl,php-net,php-http,php-web,A,Hard
+Which function initializes a cURL session?,curl_init(),curl_start(),curl_open(),init_curl(),A,Hard
+Which function sets an option for a cURL transfer?,curl_setopt(),curl_option(),set_curl(),curl_config(),A,Hard
+Which function executes a cURL session?,curl_exec(),curl_run(),exec_curl(),curl_send(),A,Hard
+What is the default time limit for a PHP script in php.ini?,30 seconds,60 seconds,Unlimited,10 seconds,A,Hard
+Which directive controls file upload size in php.ini?,upload_max_filesize,post_max_size,max_file_size,upload_size,A,Hard
+Which error level reports all errors?,E_ALL,E_ERROR,E_WARNING,E_NOTICE,A,Hard
+Which function registers a function for execution on shutdown?,register_shutdown_function(),on_shutdown(),shutdown(),end_script(),A,Hard
+What is serialization in PHP?,Converting a value to a storable representation,Encrypting data,Compressing data,Formatting data as JSON,A,Hard
+Which magic method is called when `serialize()` is executed?,__sleep(),__wakeup(),__serialize(),__save(),A,Hard
+Which magic method is called when `unserialize()` is executed?,__wakeup(),__sleep(),__unserialize(),__load(),A,Hard
+What is Type Hinting?,Specifying the expected data type of an argument,Suggesting types in comments,Auto-converting types,Casting types,A,Hard
+Can you type hint a return value in PHP 7+?,"Yes, using : Type",No,Only for classes,Only for scalars,A,Hard
+What is an Iterable?,A pseudo-type for array or object implementing Traversable,A simple array,A loop,An Iterator,A,Hard
+Which PHP configuration setting prevents session fixation?,session.use_strict_mode,session.fixation,session.prevent_fix,session.secure,A,Hard
+Which function detects the character encoding?,mb_detect_encoding(),detect_encoding(),charset(),file_encoding(),A,Hard
+Which library handles multi-byte strings (Unicode)?,mbstring,iconv,standard,unicode,A,Hard
+What is `goto` used for in PHP?,Jumping to another section of the script,Looping,Error handling,Including files,A,Hard
+What is the purpose of `final` on a class?,Prevents the class from being extended,Prevents instantiation,Makes it static,Optimizes it,A,Hard
+Which function returns the memory usage of the script?,memory_get_usage(),get_memory(),usage(),mem(),A,Hard
+Which function garbage collects cycles?,gc_collect_cycles(),garbage_collect(),free_memory(),gc_run(),A,Hard
+What is `$_ENV`?,Variables passed mostly by the OS/Shell,Environment properties of user,Global config,Server Headers,A,Hard
+Which allows iterating over a large file without loading it all?,Generators / yield,foreach,while,do-while,A,Hard
+What is Reference Assignment?,$a = &$b,$a = $b,$a == $b,$a -> $b,A,Hard
+What happens if you modify a variable assigned by reference?,Original variable also changes,Only new variable changes,Error,Nothing,A,Hard
+Which SPL Iterators exist?,"DirectoryIterator, ArrayIterator, etc.",Only FileIterator,LoopIterator,None,A,Hard
+Which function checks if a class has been defined?,class_exists(),isset_class(),has_class(),is_class(),A,Hard
+Which function checks if a method exists in a class?,method_exists(),has_method(),is_method(),check_method(),A,Hard
+What is Variable-length argument list?,function sum(...$numbers),function sum($numbers[]),"function sum($a, $b, $c)",function sum(args),A,Hard
+Which new feature in PHP 8.0 allows named arguments?,Named Arguments,Labelled Args,Keyed Params,Dict Args,A,Hard
+What is a Union Type in PHP 8?,Type1|Type2,Type1 or Type2,"Union<T1, T2>",Type1 & Type2,A,Hard
+What is the Match expression in PHP 8?,Similar to switch but returns a value and no break needed,Regex match,String match,Array match,A,Hard
+What is JIT in PHP 8?,Just In Time Compiler,Java In Time,Just In Transmit,Job In Time,A,Hard
+Which function decodes a base64 encoded string?,base64_decode(),decode_64(),unbase64(),b64_to_str(),A,Hard
+What is `session_regenerate_id()` used for?,Replacing the current session ID with a new one to prevent theft,Creating a new session,Deleting session,Getting ID,A,Hard
+Which attack involves injecting malicious SQL queries?,SQL Injection,XSS,CSRF,DDOS,A,Hard
+Which PHP function protects against XSS when outputting user data?,htmlspecialchars(),mysql_real_escape_string(),strip_tags(),urlencode(),A,Hard
+What is the Max Execution Time error?,Fatal error: Maximum execution time exceeded,Warning: Slow script,Notice: Time limit,Error: Timeout,A,Hard

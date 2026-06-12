@@ -1,0 +1,438 @@
+/* Google Fonts Import Link */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+    --primary-color: #2563eb;
+    --primary-hover: #1d4ed8;
+    --text-dark: #111827;
+    --text-light: #6b7280;
+    --bg-light: #f9fafb;
+    --white: #ffffff;
+    --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    --sidebar-width: 260px;
+    --sidebar-width-collapsed: 78px;
+    --header-height: 70px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: var(--bg-light);
+    color: var(--text-dark);
+}
+
+/* Sidebar */
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: var(--sidebar-width);
+    background: #11101d;
+    z-index: 100;
+    transition: all 0.3s ease;
+}
+
+.sidebar.close {
+    width: var(--sidebar-width-collapsed);
+}
+
+.sidebar .logo-details {
+    height: var(--header-height);
+    display: flex;
+    align-items: center;
+    width: 100%;
+    padding: 0 20px;
+    /* border-bottom: 1px solid #2d2b42; */
+}
+
+.sidebar .logo-details i {
+    font-size: 28px;
+    color: #fff;
+    min-width: 40px;
+    text-align: center;
+}
+
+.sidebar .logo-details .logo_name {
+    font-size: 20px;
+    color: #fff;
+    font-weight: 600;
+    margin-left: 10px;
+    white-space: nowrap;
+    opacity: 1;
+    transition: 0.3s;
+}
+
+.sidebar.close .logo-details .logo_name {
+    opacity: 0;
+    pointer-events: none;
+    display: none;
+}
+
+.sidebar .nav-links {
+    height: calc(100% - var(--header-height));
+    padding: 30px 0 150px 0;
+    overflow-y: auto;
+}
+
+.sidebar .nav-links::-webkit-scrollbar {
+    display: none;
+}
+
+.sidebar .nav-links li {
+    position: relative;
+    list-style: none;
+    transition: all 0.4s ease;
+}
+
+.sidebar .nav-links li:hover {
+    background: #1d1b31;
+}
+
+.sidebar .nav-links li a {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    padding: 12px 20px;
+    /* adjusted padding */
+    border-radius: 0;
+    /* removed radius for full width hover effect usually found in dark themes, or keep it? existing had no radius on li, but hover on li. Let's match old style */
+    transition: all 0.2s ease;
+}
+
+.sidebar .nav-links li a:hover {
+    background: none;
+    /* Handled by li hover */
+}
+
+.sidebar .nav-links li a.active {
+    background: none;
+    /* Old theme didn't have explicit active class background, just hover. Let's add a subtle indication or keep plain? I'll stick to simple hover matching old style */
+}
+
+.sidebar .nav-links li a i {
+    font-size: 20px;
+    min-width: 40px;
+    /* Adjusted to match expected generic width */
+    text-align: center;
+    color: #fff;
+    transition: color 0.2s;
+    height: 50px;
+    line-height: 50px;
+    min-width: 78px;
+    /* restoring old width logic */
+}
+
+.sidebar .nav-links li a .links_name {
+    font-size: 15px;
+    font-weight: 400;
+    color: #fff;
+    margin-left: 0;
+    /* Adjusted */
+    white-space: nowrap;
+    transition: 0.2s;
+}
+
+.sidebar.close .nav-links li a .links_name {
+    opacity: 0;
+    pointer-events: none;
+    display: none;
+}
+
+/* Home Section */
+.home-section {
+    position: relative;
+    background: var(--bg-light);
+    min-height: 100vh;
+    left: var(--sidebar-width);
+    width: calc(100% - var(--sidebar-width));
+    transition: all 0.3s ease;
+}
+
+.sidebar.close~.home-section {
+    left: var(--sidebar-width-collapsed);
+    width: calc(100% - var(--sidebar-width-collapsed));
+}
+
+.home-section nav {
+    background: var(--white);
+    height: var(--header-height);
+    padding: 0 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.sidebar-button i {
+    font-size: 24px;
+    cursor: pointer;
+    color: var(--text-dark);
+    margin-right: 15px;
+}
+
+.sidebar-button .dashboard {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--text-dark);
+}
+
+.profile-details {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.admin_name {
+    font-weight: 600;
+    color: var(--text-dark);
+}
+
+/* Dashboard Cards */
+.overview-boxes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 24px;
+    margin-bottom: 30px;
+}
+
+.box {
+    background: var(--white);
+    padding: 24px;
+    border-radius: 16px;
+    box-shadow: var(--shadow);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: 1px solid #f3f4f6;
+}
+
+.right-side .box-topic {
+    font-size: 14px;
+    color: var(--text-light);
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.right-side .number {
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--text-dark);
+}
+
+.box i {
+    font-size: 40px;
+    color: var(--primary-color);
+    background: #eff6ff;
+    padding: 10px;
+    border-radius: 12px;
+}
+
+/* Tables */
+.admin-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.admin-table th,
+.admin-table td {
+    padding: 14px 16px;
+    text-align: left;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.admin-table th {
+    background-color: var(--bg-light);
+    color: var(--text-light);
+    font-weight: 600;
+    font-size: 13px;
+    text-transform: uppercase;
+}
+
+.admin-table td {
+    color: var(--text-dark);
+    font-size: 14px;
+}
+
+/* Buttons */
+.btn-primary,
+.btn-success,
+.btn-outline,
+.btn-sm {
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    border: none;
+    transition: 0.2s;
+}
+
+.btn-primary {
+    background: var(--primary-color);
+    color: white;
+}
+
+.btn-primary:hover {
+    background: var(--primary-hover);
+}
+
+.btn-success {
+    background: #10b981;
+    color: white;
+}
+
+.btn-success:hover {
+    background: #059669;
+}
+
+.btn-delete {
+    background: #ef4444;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.btn-delete:hover {
+    background: #dc2626;
+}
+
+.btn-edit {
+    background: #f59e0b;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.btn-edit:hover {
+    background: #d97706;
+}
+
+.badge {
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.badge.easy {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.badge.medium {
+    background: #fef3c7;
+    color: #b45309;
+}
+
+.badge.hard {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+/* Filter & Inputs */
+.filter-input {
+    padding: 10px 15px;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+}
+
+.filter-input:focus {
+    border-color: var(--primary-color);
+}
+
+/* Pagination */
+.pagination {
+    display: flex;
+    gap: 5px;
+    margin-top: 20px;
+}
+
+.pagination a {
+    padding: 8px 14px;
+    border: 1px solid #e5e7eb;
+    border-radius: 6px;
+    color: var(--text-dark);
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.pagination a.active {
+    background: var(--primary-color);
+    color: white;
+    border-color: var(--primary-color);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .sidebar {
+        width: 78px;
+    }
+
+    .sidebar.close {
+        width: 0;
+        left: -78px;
+    }
+
+    .home-section {
+        left: 78px;
+        width: calc(100% - 78px);
+    }
+
+    .sidebar.close~.home-section {
+        left: 0;
+        width: 100%;
+    }
+
+    .sidebar .logo-details .logo_name,
+    .sidebar .nav-links li a .links_name {
+        display: none;
+    }
+
+    .sidebar .nav-links li a {
+        padding: 12px 10px;
+        justify-content: center;
+        margin: 0 5px;
+    }
+
+    .sidebar .nav-links li a i {
+        font-size: 24px;
+        margin-right: 0;
+    }
+
+    .sidebar.mobile-open {
+        width: 260px;
+        left: 0;
+    }
+
+    .sidebar.mobile-open .logo-details .logo_name,
+    .sidebar.mobile-open .nav-links li a .links_name {
+        display: block;
+    }
+
+    .sidebar.mobile-open .nav-links li a {
+        justify-content: flex-start;
+        padding: 12px 20px;
+        margin: 0 10px;
+    }
+
+    .sidebar.mobile-open .nav-links li a i {
+        margin-right: 10px;
+    }
+}

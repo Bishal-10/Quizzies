@@ -1,0 +1,226 @@
+Question,Option A,Option B,Option C,Option D,Correct Answer,Difficulty
+What is the extension of a Java code file?,.class,.java,.txt,.js,B,Easy
+Which keyword is used to define a class in Java?,class,Class,define,struct,A,Easy
+Which method is the entry point of a Java application?,start(),main(),init(),run(),B,Easy
+"To display text on the console, which command is used?",System.out.println(),console.log(),print(),echo,A,Easy
+Which data type is used to store text?,String,char,Text,txt,A,Easy
+How do you create a variable with the numeric value 5?,num x = 5,x = 5,int x = 5,float x = 5,C,Easy
+Which operator is used to compare two values?,=,==,<>,><,B,Easy
+Which keyword is used to inherit a class?,extends,implements,inherits,this,A,Easy
+Which statement is used to stop a loop?,stop,break,return,exit,B,Easy
+Which keyword is used to access methods of a package?,import,package,include,use,A,Easy
+How do you start a single-line comment in Java?,//,/*,#,<!--,A,Easy
+Which data type is used to create a variable that should store text?,String,Char,myString,string,A,Easy
+How do you create a variable with the floating number 2.8?,int x = 2.8f,byte x = 2.8f,float x = 2.8f,num x = 2.8f,C,Easy
+Which method can be used to find the length of a string?,length(),getSize(),len(),getLength(),A,Easy
+Which operator is used to add together two values?,+,&,*,#,A,Easy
+What is the correct way to create an object called 'myObj' of MyClass?,new myObj = MyClass();,MyClass myObj = new MyClass();,class MyClass = new myObj();,new MyClass myObj;,B,Easy
+Which method returns the highest value of x and y?,"Math.max(x,y)","Math.min(x,y)","Math.highest(x,y)","maximum(x,y)",A,Easy
+Which symbol is used to enclose the body of a class or method?,(),[],{},<>,C,Easy
+What is the default value of a boolean variable?,true,false,null,0,B,Easy
+Which keyword is used to create a constant variable?,final,const,static,absolute,A,Easy
+Which operator is used to multiply numbers?,%,/,*,#,C,Easy
+Which keyword is used to import a package from the Java API library?,import,package,get,lib,A,Easy
+How do you write a 'Hello World' statement in Java?,"System.out.println(""Hello World"");","Console.WriteLine(""Hello World"");","echo(""Hello World"");","print(""Hello World"");",A,Easy
+Which loop is guaranteed to execute at least once?,while,for,do-while,foreach,C,Easy
+Which array definition is correct?,int[] arr = new int[5];,int arr[] = new int[5];,Both A and B,int arr = new int[5];,C,Easy
+Which keyword is used to denote that a method does not return a value?,void,null,empty,return,A,Easy
+Which operator is the logical AND?,&&,||,&,AND,A,Easy
+Which operator is the logical OR?,||,&&,|,OR,A,Easy
+Which statement is used to skip the current iteration of a loop?,break,continue,skip,next,B,Easy
+Which access modifier makes a member accessible only within its own class?,private,public,protected,default,A,Easy
+Which access modifier makes a member accessible to all classes?,public,private,protected,default,A,Easy
+Which data type is used to store a single character?,String,char,Character,text,B,Easy
+Which Exception is thrown when an array is accessed with an illegal index?,ArrayIndexOutOfBoundsException,IndexOutOfBoundsException,ArrayException,NullPointerException,A,Easy
+What value is returned by `Math.sqrt(16)`?,4.0,16,8,256,A,Easy
+Which method converts a String to uppercase?,toUpperCase(),toUpper(),upperCase(),caseUpper(),A,Easy
+Which method converts a String to lowercase?,toLowerCase(),toLower(),lowerCase(),caseLower(),A,Easy
+What is the index of the first element in an array?,0,1,-1,Depends on OS,A,Easy
+Which keyword refers to the current object?,this,super,object,me,A,Easy
+Which keyword refers to the parent class?,super,this,parent,base,A,Easy
+What does the 'static' keyword mean?,"Belongs to the class, not instance",Cannot be changed,Is private,Is dynamic,A,Easy
+Which primitive data type has the largest range?,long,int,short,byte,A,Easy
+Which primitive data type has the smallest range?,byte,short,int,double,A,Easy
+Which package contains the Scanner class?,java.util,java.io,java.lang,java.net,A,Easy
+How do you read a string input from the console using Scanner?,scanner.nextLine(),scanner.nextString(),scanner.read(),scanner.get(),A,Easy
+Which method checks if two strings are equal?,equals(),==,compareTo(),isSame(),A,Easy
+What is a constructor?,A special method to initialize objects,A method to destroy objects,A static block,A variable,A,Easy
+Can a constructor have a return type?,No,Yes,Only void,Only int,A,Easy
+Can you overload a method in Java?,Yes,No,Only if static,Only if private,A,Easy
+Which symbol is used for single-line comments?,//,/*,#,--,A,Easy
+Which symbol is used for multi-line comments start?,/*,//,<!--,#,A,Easy
+Which data type is appropriate for a true/false value?,boolean,int,String,char,A,Easy
+What is the wrapper class for int?,Integer,Int,Number,Float,A,Easy
+What is the wrapper class for char?,Character,Char,String,Text,A,Easy
+Which statement is used to handle exceptions?,try-catch,if-else,switch-case,for-each,A,Easy
+Which block is always executed after try-catch?,finally,final,finish,done,A,Easy
+"How do you parse a string ""10"" to an int?","Integer.parseInt(""10"")","Integer.parse(""10"")","(int)""10""","Int.val(""10"")",A,Easy
+Which operator is used for modulus (remainder)?,%,/,#,mod,A,Easy
+What is the result of 10 / 3 in integer arithmetic?,3,3.33,4,3.0,A,Easy
+Which keyword is used to declare an interface?,interface,class,implements,abstract,A,Easy
+Can an interface have method bodies (before Java 8)?,No,Yes,Only static,Only private,A,Easy
+"In Java, arrays are:",Objects,Primitives,Functions,None,A,Easy
+What is the default value of an int variable?,0,1,null,undefined,A,Easy
+What is the default value of an object reference?,null,0,Object,void,A,Easy
+Which package is imported by default?,java.lang,java.util,java.io,java.awt,A,Easy
+which method prints a new line after the message?,println(),print(),printf(),write(),A,Easy
+Is Java platform-independent?,Yes,No,Depends on compiler,Only on Windows,A,Easy
+What does JVM stand for?,Java Virtual Machine,Java Variable Machine,Java Version Machine,Java Virtual Memory,A,Easy
+What does JRE stand for?,Java Runtime Environment,Java Run Engine,Java Real Environment,Java Read Environment,A,Easy
+What does JDK stand for?,Java Development Kit,Java Developer Kit,Java Design Kit,Java Debug Kit,A,Easy
+Which keyword is used to throw an exception manually?,throw,throws,try,catch,A,Easy
+Which keyword indicates that a method throws an exception?,throws,throw,exception,try,A,Easy
+Can you override a static method?,No,Yes,Sometimes,Only main,A,Easy
+Can a class extend multiple classes?,No,Yes,Depends on JVM,If abstract,A,Easy
+Can a class implement multiple interfaces?,Yes,No,Only one,Up to 5,A,Easy
+Which collection stores unique elements?,Set,List,Map,Array,A,Easy
+What is the parent class of all classes in Java?,Object,Class,System,Root,A,Medium
+Which concept of OOP creates a new class from an existing class?,Inheritance,Polymorphism,Encapsulation,Abstraction,A,Medium
+Which concept restricts access to certain components?,Encapsulation,Inheritance,Polymorphism,Abstraction,A,Medium
+Which concept allows performing a single action in different ways?,Polymorphism,Inheritance,Encapsulation,Abstraction,A,Medium
+Which keyword prevents a class from being subclassed?,final,static,abstract,private,A,Medium
+Which keyword prevents a method from being overridden?,final,static,abstract,private,A,Medium
+What is an abstract class?,A class that cannot be instantiated,A class with no methods,A class without fields,A final class,A,Medium
+Can an abstract class have a constructor?,Yes,No,Only private,Only static,A,Medium
+Which Map implementation maintains insertion order?,LinkedHashMap,HashMap,TreeMap,Hashtable,A,Medium
+Which Map implementation sorts keys?,TreeMap,HashMap,LinkedHashMap,Hashtable,A,Medium
+Which List implementation is synchronized?,Vector,ArrayList,LinkedList,List,A,Medium
+What is the time complexity of accessing an element in an ArrayList?,O(1),O(n),O(log n),O(n^2),A,Medium
+What is the time complexity of accessing an element in a LinkedList?,O(n),O(1),O(log n),O(n^2),A,Medium
+What is the difference between StringBuffer and StringBuilder?,"StringBuffer is synchronized, StringBuilder is not",StringBuilder is synchronized,No difference,StringBuffer is faster,A,Medium
+Which method is used to compare two objects for equality?,equals(),==,compareTo(),matches(),A,Medium
+What is the contract between equals() and hashCode()?,"If equals() is true, hashCode() must be same","If hashCode() is same, equals() must be true",No relation,Must be different,A,Medium
+How do you create a thread in Java?,Extending Thread class or implementing Runnable,Extending Runnable,Implementing Thread,Using Executor only,A,Medium
+Which method starts a thread?,start(),run(),init(),execute(),A,Medium
+What happens if you call run() directly instead of start()?,"It runs in the current thread, not a new one",It starts a new thread,It throws error,Nothing,A,Medium
+Which keyword is used to synchronize a method?,synchronized,lock,volatile,atomic,A,Medium
+What is the 'volatile' keyword used for?,Indicates variable value may change unexpectedly (thread visibility),Makes variable constant,Prevents serialization,Makes variable private,A,Medium
+Which exception is checked?,IOException,NullPointerException,ArithmeticException,RuntimeException,A,Medium
+Which exception is unchecked (Runtime)?,NullPointerException,IOException,SQLException,ClassNotFoundException,A,Medium
+What does the 'transient' keyword do?,Prevents a field from being serialized,Makes a field temporary,Makes a field private,Prevents modification,A,Medium
+What is the purpose of the 'finalize' method?,Called by Garbage Collector before object destruction,To finish main method,To close files,To stop threads,A,Medium
+Which interface does `ArrayList` implement?,List,Set,Map,Queue,A,Medium
+What is a marker interface?,An interface with no methods,An interface with one method,An abstract interface,A functional interface,A,Medium
+Examples of marker interface?,"Serializable, Cloneable",Runnable,Comparable,Iterable,A,Medium
+Which functional interface has one abstract method?,FunctionalInterface,MarkerInterface,AbstractInterface,SingleInterface,A,Medium
+What is a lambda expression?,A short block of code which takes parameters and returns a value,A variable,A class,A method,A,Medium
+Which symbol represents lambda expression?,->,=>,::,..,A,Medium
+What is the Stream API used for?,Processing sequences of elements (functional style),File I/O,Networking,Database connection,A,Medium
+Which method in Stream is used to transform elements?,map(),filter(),reduce(),collect(),A,Medium
+Which method in Stream is used to filter elements?,filter(),map(),reduce(),collect(),A,Medium
+Difference between 'throw' and 'throws'?,"throw is used to throw an exception, throws declares it","throw declares, throws throws",Same meaning,throw is for methods,A,Medium
+What is inheritance?,Mechanism where one class acquires properties of another,Creating new object,Hiding data,Polymorphism,A,Medium
+Does Java support multiple inheritance of classes?,No,Yes,Through interfaces only,Sometimes,A,Medium
+Why doesn't Java support multiple inheritance of classes?,To avoid Diamond Problem,Compiler complexity,Memory issues,Platform dependency,A,Medium
+What is method overloading?,Multiple methods with same name but different parameters,Same signature in subclass,Hiding method,Overriding,A,Medium
+What is method overriding?,Subclass provides specific implementation of a method in superclass,Same name different parameters,Static method same signature,Final method,A,Medium
+Can we override a private method?,No,Yes,If static,If final,A,Medium
+What is the default value of a local variable?,No default value (must be initialized),null,0,undefined,A,Medium
+What is the operator 'instanceof' used for?,To test if an object is an instance of a specific class,To check types,To cast,To create instance,A,Medium
+What is Type Casting?,Converting one data type to another,Creating types,Checking types,Hiding types,A,Medium
+What is widening casting?,Converting smaller type to larger type size (automatic),Larger to smaller,Object to String,String to int,A,Medium
+What is narrowing casting?,Converting larger type to smaller size (manual),Smaller to larger,Int to double,Char to int,A,Medium
+How to parse JSON in Java (standard)?,Using libraries like Jackson or Gson,Standard lib has simple parser,Manually,Java.json,A,Medium
+Which class is used to read text from a character-input stream?,BufferedReader,FileReader,InputStream,Scanner,A,Medium
+Which class represents a mutable string?,StringBuilder,String,CharBuffer,Text,A,Medium
+Which collection allows duplicate elements?,List,Set,Map (Keys),None,A,Medium
+Which collection does NOT allow duplicate elements?,Set,List,Queue,Stack,A,Medium
+What is an Enum?,A special class that represents a group of constants,A number,A list,A map,A,Medium
+Can an Enum implement an interface?,Yes,No,Only Serializable,Only Cloneable,A,Medium
+Can an Enum extend a class?,No (implicitly extends java.lang.Enum),Yes,Only Object,Only Number,A,Medium
+What is garbage collection?,Automatic memory management,Deleting files,Closing connections,Cleaning code,A,Medium
+How can you request garbage collection?,System.gc(),System.free(),Memory.clean(),Runtime.gc(),A,Medium
+Does System.gc() guarantee execution?,No,Yes,Always,On Windows only,A,Medium
+What is a NullPointerException?,Thrown when attempting to access an object with a null reference,Pointer error,Array index error,IO error,A,Medium
+How to avoid NullPointerException?,Check for null before access,Use try-catch,Use Optional,All of the above,D,Medium
+What is the 'super' keyword used for?,Refer to superclass objects/methods/constructors,Refer to current object,Refer to static,Refer to constants,A,Medium
+Can you instantiate an interface?,No,Yes,If it has fields,If it has default methods,A,Medium
+What is an anonymous inner class?,A class defined without a name inside another class,A private class,A static class,A lambda,A,Medium
+What is a static block?,Block of code executed when class is loaded,Executed when object created,Executed before main,Executed after main,A,Medium
+Can a method be static and abstract?,No,Yes,If void,If public,A,Medium
+What is the Diamond Problem?,Ambiguity arose from multiple inheritance,Memory leak,Thread deadlock,Recursive loop,A,Medium
+Which class is the root of the exception hierarchy?,Throwable,Exception,Error,Object,A,Medium
+Difference between Error and Exception?,"Error is serious (system), Exception is handleable (app)",No difference,Error is checked,Exception is unchecked,A,Medium
+What is Serialization?,Converting object state to byte stream,Converting byte stream to object,Encryption,Parsing,A,Medium
+What is Deserialization?,Converting byte stream to object,Converting object to bytes,Decryption,Formatting,A,Medium
+What is `serialVersionUID`?,Unique identifier for Serializable classes,Version of Java,ID of object,Random number,A,Medium
+What is the difference between Comparable and Comparator?,"Comparable - natural ordering (compareTo), Comparator - custom ordering (compare)",Comparable is external,Comparator is internal,No difference,A,Medium
+Which method is used in Comparable?,compareTo(),compare(),equals(),sort(),A,Medium
+Which method is used in Comparator?,compare(),compareTo(),equals(),sort(),A,Medium
+What is `var` in Java 10+?,Local variable type inference,Variable keyword,Dynamic type,Variant,A,Medium
+Can `var` be used for field declaration?,No,Yes,If static,If final,A,Medium
+What is the difference between fail-fast and fail-safe iterators?,"Fail-fast throws ConcurrentModificationException during iteration if modified, fail-safe does not",Fail-safe throws,Fail-fast assumes no failure,Fail-safe is faster,A,Hard
+How does a HashMap work internally?,Using an array of buckets and hashing keys,Using a list,Using a tree only,Using a binary search,A,Hard
+What happens in HashMap collision?,Entry is stored in a linked list (or Tree in Java 8+) in the same bucket,Overwrites old value,Throws exception,Creates new bucket,A,Hard
+When does HashMap switch from LinkedList to Red-Black Tree?,When bucket size exceeds 8 (TREEIFY_THRESHOLD),Size > 10,Size > 5,Never,A,Hard
+What is the purpose of WeakHashMap?,Entries are removed when key is no longer referenced elsewhere,Weak keys,Weak values,Not synchronized,A,Hard
+What is the `Double-Checked Locking` pattern?,Used to reduce overhead of acquiring a lock for lazy initialization,Double encryption,Two locks,Deadlock prevention,A,Hard
+What is a ThreadLocal variable?,A variable that provides a separate value for each thread,A local variable,A global variable,A synchronized variable,A,Hard
+What is the difference between wait() and sleep()?,"wait() releases lock, sleep() keeps lock",wait() keeps lock,sleep() releases lock,No difference,A,Hard
+What is a CountDownLatch?,A synchronizer that allows threads to wait until a set of operations completes,A counter,A timer,A lock,A,Hard
+What is a CyclicBarrier?,Allows a set of threads to all wait for each other to reach a common barrier point,A gate,A lock,A cycle,A,Hard
+What is `ForkJoinPool`?,A thread pool for running recursive tasks (divide and conquer),A connection pool,A database pool,A string pool,A,Hard
+What is the difference between submit() and execute() in ExecutorService?,"submit() returns a Future, execute() returns void",execute returns Future,submit is void,No difference,A,Hard
+What is `CompletableFuture`?,A Future that may be explicitly completed (features for chaining/composition),A completed future,A simple future,A thread,A,Hard
+What does `AtomicInteger` provide?,Atomic operations on int (thread-safe without locks),Integer wrapper,Volatile int,Synchronized int,A,Hard
+What is the ABA problem in concurrency?,"A value changes from A to B and back to A, fooling CAS",A deadlock,A race condition,Memory leak,A,Hard
+How is the String Constant Pool implemented?,A special area in Heap memory,In Stack,In Metaspace,On Disk,A,Hard
+What is Metaspace in Java 8?,"Replacement for PermGen, stores class metadata using native memory",Heap space,Stack space,Disk space,A,Hard
+What causes `OutOfMemoryError: Metaspace`?,Loading too many classes / class loaders leak,Creating too many objects,Recursion,Big arrays,A,Hard
+What is a PhantomReference?,Reference for which the object is finalized but memory not reclaimed yet (interaction with queue),Ghost object,Strong reference,Weak reference,A,Hard
+What is Try-with-resources?,A try statement that declares resources to close automatically (AutoCloseable),A try catch block,A resources file,A specific Exception,A,Hard
+Which interface must be implemented for Try-with-resources?,AutoCloseable,Closeable,Disposable,Finallizable,A,Hard
+What is `invokedynamic` bytecode?,Instruction to support dynamic languages on JVM (used by Lambdas),Dynamic invocation,Reflection,Proxy,A,Hard
+What is Type Erasure?,Generic type information is removed at compile time,Deleting types,Clearing memory,Type checking,A,Hard
+Why are Generics used?,Type safety and code reuse,Better performance,Less memory,Faster compilation,A,Hard
+Can you use primitive types as Generic arguments?,No (must use wrappers),Yes,In Java 10+,Only int,A,Hard
+What is a wildcard `?` in Generics?,Represents an unknown type,Optional,Null,Any object,A,Hard
+Difference between `<? extends T>` and `<? super T>`?,"Upper bound vs Lower bound (PECS: Producer Extends, Consumer Super)","Extends includes, Super excludes",No difference,Extends is for classes,A,Hard
+What is ReentrantLock?,"A lock with same behavior as synchronized but more features (fairness, tryLock)",Recursive lock,Simple lock,Read lock,A,Hard
+What is a ReadWriteLock?,"Maintain a pair of locks, one for read-only, one for write",Lock for files,Lock for db,Sync lock,A,Hard
+What is Classloader?,Part of JRE that dynamically loads Java classes into JVM,Compiles class,Links class,Runs class,A,Hard
+What are the 3 built-in Classloaders?,"Bootstrap, Extension (Platform), System (App)","Main, Sub, Child","Core, Lib, User","Java, Javax, Sun",A,Hard
+What is the delegation hierarchy model?,Classloader delegates search to parent before loading itself,Searches itself first,Searches random,Searches all,A,Hard
+What is Reflection API used for?,"Inspect/modify runtime behavior of app (classes, methods)",Graphics,Networking,Printing,A,Hard
+Is Reflection slow?,"Yes, generally slower than direct calls","No, faster",Same speed,Depends on OS,A,Hard
+What is Dynamic Proxy?,Creating a proxy instance at runtime for interfaces,Static proxy,Network proxy,Design pattern,A,Hard
+What is `Unsafe` class?,"Internal API for low-level operations (direct memory access, etc.)",A dangerous class,Deprecated class,Security breach,A,Hard
+What is `System.arraycopy()`?,Native method to copy arrays efficiently,Java method,Loop copy,Clone,A,Hard
+What is the difference between Shallow Copy and Deep Copy?,"Shallow copies reference, Deep copies values recursively",Shallow is full copy,Deep is partial,No difference,A,Hard
+How to perform Deep Copy?,Serialization or recursive cloning,System.arraycopy,clone(),assignment,A,Hard
+What is JNI?,Java Native Interface (call C/C++ code),Java Network Interface,Java Name Interface,Java Node Interface,A,Hard
+What is The definition of Immutable Object?,State cannot be modified after construction,State is static,Final class,Constant object,A,Hard
+How to create an Immutable class?,"Final class, private final fields, no setters, deep copy mutable fields in getter/constructor",Just final class,Just private fields,Use record,A,Hard
+What is a Java Record (Java 14+)?,A succinct syntax for immutable data carrier classes,A struct,A log,A file,A,Hard
+What is Project Loom (Virtual Threads)?,Lightweight user-mode threads for high concurrency,New GUI,New Compiler,Textile library,A,Hard
+What is `Optional` class?,Container object which may or may not contain a non-null value,A choice,A flag,Nullable,A,Hard
+What is StackOverflowError?,Thrown when stack recursion is too deep,Memory full,Heap full,Metaspace full,A,Hard
+Are Java Streams reuseable?,"No, once terminal operation is called, stream is closed",Yes,Sometimes,If parallel,A,Hard
+What is Parallel Stream?,Stream operations executed in parallel using ForkJoinPool,Two streams,Fast stream,Network stream,A,Hard
+When to use Parallel Stream?,CPU intensive tasks on large datasets,I/O tasks,Small lists,Always,A,Hard
+What is `Function` interface?,Takes argument T and returns R,Takes no args,Returns void,Predicate,A,Hard
+What is `Consumer` interface?,Takes argument T and returns nothing,Returns value,Takes two args,Boolean return,A,Hard
+What is `Supplier` interface?,Returns a result of type T (no args),Consumes value,Maps value,Filters value,A,Hard
+What is `Predicate` interface?,Takes argument T and returns boolean,Returns object,Consumes T,Supplies T,A,Hard
+What is Method Reference `::`?,Shorthand notation for a lambda expression calling a method,Pointer,Call,Import,A,Hard
+What is the difference between `Checked` and `Unchecked` exceptions in try-catch enforcement?,"Checked must be caught or declared, Unchecked not required",Unchecked must be caught,Checked are runtime,Unchecked are IO,A,Hard
+What is internal iteration vs external iteration?,Stream API (Internal) vs for-loops (External),While keys,Iterator vs invalid,Index vs key,A,Hard
+What is `Spliterator`?,Object for traversing and partitioning elements of a source (Parallelism support),Split iterator,Array splitter,List iterator,A,Hard
+Can you use `this` in a static context?,No,Yes,In Java 8,If main,A,Hard
+What is Covariant Return Type?,Overriding method can return a subclass of the type returned by overridden method,Return void,Return Object,Return primitive,A,Hard
+What allows `try(Resource r = ...)` syntax?,Implementation of AutoCloseable interface,Try catch,File class,Static import,A,Hard
+What is the Default Method in Interface?,Method with body in interface (backward compatibility),Abstract method,Static method,Private method,A,Hard
+Why were default methods introduced?,To add functionality to interfaces without breaking implementing classes (Streams API related),For fun,To replace abstract class,To support multiple inheritance,A,Hard
+What is a Static Method in Interface?,Helper methods specific to interface,Global method,Instance method,Abstract method,A,Hard
+What is Module System (Project Jigsaw) introduced in Java 9?,Modularization of JDK and applications (module-info.java),Jigsaw puzzle,New GUI,Threading,A,Hard
+What represents a Module descriptor?,module-info.java,package-info.java,pom.xml,build.gradle,A,Hard
+What is `jlink`?,Tool to create custom runtime images,Linker,Compiler,Debugger,A,Hard
+What is Garbage First (G1) GC?,"Server-style GC, partitions heap into regions, prioritizes most garbage",Client GC,Serial GC,CMS,A,Hard
+What is ZGC?,Scalable low-latency garbage collector,Zero GC,Zip GC,Zone GC,A,Hard
+What is GraalVM?,"High-performance JDK distribution (Polyglot, Native Image)",New Java,Virtual Machine,Compiler,A,Hard
+What is Native Image?,Ahead-of-time compiled Java application (standalone executable),Bytecode,Jar,Zip,A,Hard
+What is Sealed Class (Java 15+)?,Restricts which other classes may extend it,Final class,Private class,Static class,A,Hard
+What is Pattern Matching for instanceof?,instanceof checking and casting in one step,Regex,String match,Design pattern,A,Hard
+What is Switch Expression?,Updated switch that returns value (yield/arrow syntax),Old switch,Boolean switch,Toggle,A,Hard
+What is Text Block?,Multi-line string literal,Comment,Block code,HTML,A,Hard
+What is `NullPointerException` regarding helpful info in Java 14+?,JVM shows precisely which variable was null,Nothing,Just NPE,Stack trace,A,Hard
